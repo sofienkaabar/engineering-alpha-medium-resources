@@ -12,3 +12,5 @@ I need an internet connection. I print my comparisons in the terminal and keep t
 I rebalance only at later openings, use matured training groups and charge 0.1% on actual purchase and sale amounts. I study the named fixed stock panel, not a survivorship-free market universe.
 
 I keep the markets, periods and rules fixed in the script. I may see revised results if historical records change.
+
+[My article](https://abouttrading.substack.com/p/can-a-ranking-model-pick-stocks-better)

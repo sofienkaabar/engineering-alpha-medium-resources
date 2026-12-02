@@ -12,3 +12,5 @@ I need an internet connection. I print my comparisons in the terminal and keep t
 I use a small-order price replay with a five-basis-point fee and a three-basis-point modeled spread/slippage allowance. I do not claim executable quotes or market impact. I print zero-volume and participation diagnostics because a completed bar does not guarantee a fill.
 
 I keep the markets, periods and rules fixed in the script. I may see revised results if historical records change.
+
+[My article](https://abouttrading.substack.com/p/does-following-the-volume-help-you)
