@@ -12,3 +12,5 @@ I need an internet connection for the fixed historical inputs. I print my calcul
 I use four stocks, fixed 50/200-session averages and weekly opening orders. I keep inactive sleeves in cash at zero interest, cap every stock at a quarter of the account and charge 0.1% on every purchase and sale. I compare with the simpler price-above-average rule and equal-weight buy and hold.
 
 I may see slightly different results if historical data is revised.
+
+[My article](https://abouttrading.substack.com/p/trend-following-from-a-to-z-rules)

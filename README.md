@@ -1,6 +1,6 @@
 # My article code
 
-I keep the code for my Engineering Alpha and Medium articles here. I explain how I run each companion in its README. I use Python 3.11.
+I keep my Engineering Alpha and Medium companion code here. I explain how I run each script in its first-person README. I use Python 3.11.
 
 1\. [Can a Moving Average Rescue an Overnight Trading Strategy?](1.%20Can%20a%20Moving%20Average%20Rescue%20an%20Overnight%20Trading%20Strategy/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/can-a-moving-average-rescue-an-overnight)
 
@@ -48,11 +48,19 @@ I keep the code for my Engineering Alpha and Medium articles here. I explain how
 
 25\. [Can Several Small Wicks Beat One Perfect Hammer?](25.%20Can%20Several%20Small%20Wicks%20Beat%20One%20Perfect%20Hammer/README.md) | [Medium article](https://kaabar-sofien.medium.com/can-several-small-wicks-beat-one-perfect-hammer-baa648630a28)
 
+28\. [Should You Buy Back a Trend You Just Sold?](28.%20Should%20You%20Buy%20Back%20a%20Trend%20You%20Just%20Sold/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/should-you-buy-back-a-trend-you-just)
+
+29\. [Which Low-Correlation Pairs Still Lose Together?](29.%20Which%20Low-Correlation%20Pairs%20Still%20Lose%20Together/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/which-low-correlation-pairs-still)
+
 30\. [Do Bursts of Trading Warn You Before Volatility Arrives?](30.%20Do%20Bursts%20of%20Trading%20Warn%20You%20Before%20Volatility%20Arrives/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/do-bursts-of-trading-warn-you-before)
 
 31\. [Can a Pretrained Model Beat a Simple Trading-Range Forecast?](31.%20Can%20a%20Pretrained%20Model%20Beat%20a%20Simple%20Trading-Range%20Forecast/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/can-a-pretrained-model-beat-a-simple)
 
-35\. [Trend Following From A to Z: Rules, Position Sizing, and Backtesting](35.%20Trend%20Following%20From%20A%20to%20Z%20Rules%2C%20Position%20Sizing%2C%20and%20Backtesting/README.md)
+32\. [A Moving Average That Refuses to Chase Every Small Move](32.%20A%20Moving%20Average%20That%20Refuses%20to%20Chase%20Every%20Small%20Move/README.md) | [Medium article](https://kaabar-sofien.medium.com/a-moving-average-that-refuses-to-chase-every-small-move-4e1e4d0288fd)
+
+33\. [Can You Detect a Triangle Before the Breakout Happens?](33.%20Can%20You%20Detect%20a%20Triangle%20Before%20the%20Breakout%20Happens/README.md) | [Medium article](https://kaabar-sofien.medium.com/can-you-detect-a-triangle-before-the-breakout-happens-4b561516e308)
+
+35\. [Trend Following From A to Z: Rules, Position Sizing, and Backtesting](35.%20Trend%20Following%20From%20A%20to%20Z%20Rules%2C%20Position%20Sizing%2C%20and%20Backtesting/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/trend-following-from-a-to-z-rules)
 
 36\. [Do Dollar Bars Improve a Forecast Built From the Same Trades?](36.%20Do%20Dollar%20Bars%20Improve%20a%20Forecast%20Built%20From%20the%20Same%20Trades/README.md)
 
@@ -62,13 +70,27 @@ I keep the code for my Engineering Alpha and Medium articles here. I explain how
 
 39\. [How to Become a Quant Trader: What to Learn and What to Build](39.%20How%20to%20Become%20a%20Quant%20Trader%20What%20to%20Learn%20and%20What%20to%20Build/README.md)
 
-40\. [ATR From Scratch: Understanding Price Moves, Stops, and Position Size](40.%20ATR%20From%20Scratch%20Understanding%20Price%20Moves%2C%20Stops%2C%20and%20Position%20Size/README.md)
+40\. [ATR From Scratch: Understanding Price Moves, Stops, and Position Size](40.%20ATR%20From%20Scratch%20Understanding%20Price%20Moves%2C%20Stops%2C%20and%20Position%20Size/README.md) | [Medium article](https://kaabar-sofien.medium.com/atr-from-scratch-understanding-price-moves-stops-and-position-size-408dcad06d39)
 
 41\. [XGBoost From Scratch: How Trees Learn From Their Mistakes](41.%20XGBoost%20From%20Scratch%20How%20Trees%20Learn%20From%20Their%20Mistakes/README.md)
 
+42\. [HRP From Scratch: Building a Portfolio Around Risks That Belong Together](42.%20HRP%20From%20Scratch%20Building%20a%20Portfolio%20Around%20Risks%20That%20Belong%20Together/README.md)
+
+43\. [Ten Signals, One Market Move: Training With Overlapping Trades](43.%20Ten%20Signals%2C%20One%20Market%20Move%20Training%20With%20Overlapping%20Trades/README.md)
+
+44\. [Fractional Differentiation: A Middle Ground Between Prices and Returns](44.%20Fractional%20Differentiation%20A%20Middle%20Ground%20Between%20Prices%20and%20Returns/README.md)
+
+45\. [The Three Ways a Trade Can End: Targets, Stops, and Time Limits](45.%20The%20Three%20Ways%20a%20Trade%20Can%20End%20Targets%2C%20Stops%2C%20and%20Time%20Limits/README.md)
+
+46\. [How Leverage Turns Small Moves Into Big Losses](46.%20How%20Leverage%20Turns%20Small%20Moves%20Into%20Big%20Losses/README.md)
+
+47\. [How to Build a Trading Journal You Can Actually Learn From](47.%20How%20to%20Build%20a%20Trading%20Journal%20You%20Can%20Actually%20Learn%20From/README.md)
+
+48\. [How Many Losing Trades in a Row Is Normal?](48.%20How%20Many%20Losing%20Trades%20in%20a%20Row%20Is%20Normal/README.md)
+
 ## My essays
 
-I link my published essays here; I do not have a numerical companion script for these pieces.
+I link my published essays here; I have no numerical companion for these pieces.
 
 [Taking a Loss Without Turning the Next Trade Into a Rescue Mission](https://kaabar-sofien.medium.com/taking-a-loss-without-turning-the-next-trade-into-a-rescue-mission-76ed33eba133)
 
