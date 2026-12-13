@@ -12,3 +12,5 @@ I need an internet connection for the fixed historical inputs. I print my calcul
 I apply a 10% annual volatility target with no borrowing and charge 0.1% on traded purchases and sales. I resize only at observed openings, after my existing position has absorbed the overnight move. I attribute losses to overnight and daytime holdings, use zero-interest cash and compare with fixed exposure selected before evaluation.
 
 I may see slightly different results if historical data is revised.
+
+[My article](https://abouttrading.substack.com/p/can-a-volatility-target-protect-you)

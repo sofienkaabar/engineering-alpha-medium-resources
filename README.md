@@ -62,17 +62,17 @@ I keep my Engineering Alpha and Medium companion code here. I explain how I run 
 
 35\. [Trend Following From A to Z: Rules, Position Sizing, and Backtesting](35.%20Trend%20Following%20From%20A%20to%20Z%20Rules%2C%20Position%20Sizing%2C%20and%20Backtesting/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/trend-following-from-a-to-z-rules)
 
-36\. [Do Dollar Bars Improve a Forecast Built From the Same Trades?](36.%20Do%20Dollar%20Bars%20Improve%20a%20Forecast%20Built%20From%20the%20Same%20Trades/README.md)
+36\. [Do Dollar Bars Improve a Forecast Built From the Same Trades?](36.%20Do%20Dollar%20Bars%20Improve%20a%20Forecast%20Built%20From%20the%20Same%20Trades/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/do-dollar-bars-improve-a-forecast)
 
-37\. [Can a Volatility Target Protect You From the Next Overnight Gap?](37.%20Can%20a%20Volatility%20Target%20Protect%20You%20From%20the%20Next%20Overnight%20Gap/README.md)
+37\. [Can a Volatility Target Protect You From the Next Overnight Gap?](37.%20Can%20a%20Volatility%20Target%20Protect%20You%20From%20the%20Next%20Overnight%20Gap/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/can-a-volatility-target-protect-you)
 
-38\. [Can an Additive Model Find Better Conditions for Buying the Dip?](38.%20Can%20an%20Additive%20Model%20Find%20Better%20Conditions%20for%20Buying%20the%20Dip/README.md)
+38\. [Can an Additive Model Find Better Conditions for Buying the Dip?](38.%20Can%20an%20Additive%20Model%20Find%20Better%20Conditions%20for%20Buying%20the%20Dip/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/can-an-additive-model-find-better)
 
-39\. [How to Become a Quant Trader: What to Learn and What to Build](39.%20How%20to%20Become%20a%20Quant%20Trader%20What%20to%20Learn%20and%20What%20to%20Build/README.md)
+39\. [How to Become a Quant Trader: What to Learn and What to Build](39.%20How%20to%20Become%20a%20Quant%20Trader%20What%20to%20Learn%20and%20What%20to%20Build/README.md) | [Medium article](https://kaabar-sofien.medium.com/how-to-become-a-quant-trader-what-to-learn-and-what-to-build-45cdddcd5fb3)
 
 40\. [ATR From Scratch: Understanding Price Moves, Stops, and Position Size](40.%20ATR%20From%20Scratch%20Understanding%20Price%20Moves%2C%20Stops%2C%20and%20Position%20Size/README.md) | [Medium article](https://kaabar-sofien.medium.com/atr-from-scratch-understanding-price-moves-stops-and-position-size-408dcad06d39)
 
-41\. [XGBoost From Scratch: How Trees Learn From Their Mistakes](41.%20XGBoost%20From%20Scratch%20How%20Trees%20Learn%20From%20Their%20Mistakes/README.md)
+41\. [XGBoost From Scratch: How Trees Learn From Their Mistakes](41.%20XGBoost%20From%20Scratch%20How%20Trees%20Learn%20From%20Their%20Mistakes/README.md) | [Medium article](https://kaabar-sofien.medium.com/xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f3d75)
 
 42\. [HRP From Scratch: Building a Portfolio Around Risks That Belong Together](42.%20HRP%20From%20Scratch%20Building%20a%20Portfolio%20Around%20Risks%20That%20Belong%20Together/README.md)
 

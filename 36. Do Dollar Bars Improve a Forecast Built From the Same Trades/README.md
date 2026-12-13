@@ -12,3 +12,5 @@ I need an internet connection for the fixed historical inputs. I print my calcul
 I use real aggregate trade records for ETH, ADA and LINK on six fixed dates. I determine dollar thresholds on the first date, fit on three earlier dates and evaluate two later dates. I compare identical next-five-minute volatility targets, including a common elapsed-window control and recent-volatility baseline. I reset bar construction each UTC day. I measure forecast error, not trading profit; I need enough memory for one daily trade archive at a time.
 
 I may see slightly different results if historical data is revised.
+
+[My article](https://abouttrading.substack.com/p/do-dollar-bars-improve-a-forecast)

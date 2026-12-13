@@ -12,3 +12,5 @@ I need an internet connection for the fixed historical inputs. I print my calcul
 I use predefined selloffs on four healthcare stocks. I refit annually on mature labels, learn transformations from training data and compare additive splines with linear and shallow boosted models. I include 0.1% entry and exit costs in my five-interval target. I report overlapping forecast examples, not an investable account or causal feature effects.
 
 I may see slightly different results if historical data is revised.
+
+[My article](https://abouttrading.substack.com/p/can-an-additive-model-find-better)

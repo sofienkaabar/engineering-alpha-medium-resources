@@ -12,3 +12,5 @@ I need an internet connection for the fixed historical inputs. I print my calcul
 I use a small CSCO project to practice price inspection, a completed-close rule, following-open execution and funded cash accounting. I charge 0.1% on purchases and sales and compare with buy and hold. I use this as a learning exercise, not a hiring qualification or an earnings promise.
 
 I may see slightly different results if historical data is revised.
+
+[My article](https://kaabar-sofien.medium.com/how-to-become-a-quant-trader-what-to-learn-and-what-to-build-45cdddcd5fb3)
