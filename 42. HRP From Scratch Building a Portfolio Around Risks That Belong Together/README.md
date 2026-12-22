@@ -10,3 +10,5 @@ python experiment.py
 I implement the allocation independently from the published HRP idea. I use trailing returns, monthly opening rebalancing and 0.1% costs on purchases and sales. I compare equal weights, inverse volatility and holding. I use no expected-return forecast or borrowing.
 
 I print calculations in the terminal. I keep fixed dates and assumptions in my script, and I export no article text, charts or data files.
+
+I published this article on [Engineering Alpha](https://abouttrading.substack.com/p/hrp-from-scratch-building-a-portfolio).

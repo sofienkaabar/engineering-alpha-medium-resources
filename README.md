@@ -74,19 +74,23 @@ I keep my Engineering Alpha and Medium companion code here. I explain how I run 
 
 41\. [XGBoost From Scratch: How Trees Learn From Their Mistakes](41.%20XGBoost%20From%20Scratch%20How%20Trees%20Learn%20From%20Their%20Mistakes/README.md) | [Medium article](https://kaabar-sofien.medium.com/xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f3d75)
 
-42\. [HRP From Scratch: Building a Portfolio Around Risks That Belong Together](42.%20HRP%20From%20Scratch%20Building%20a%20Portfolio%20Around%20Risks%20That%20Belong%20Together/README.md)
+42\. [HRP From Scratch: Building a Portfolio Around Risks That Belong Together](42.%20HRP%20From%20Scratch%20Building%20a%20Portfolio%20Around%20Risks%20That%20Belong%20Together/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/hrp-from-scratch-building-a-portfolio)
 
-43\. [Ten Signals, One Market Move: Training With Overlapping Trades](43.%20Ten%20Signals%2C%20One%20Market%20Move%20Training%20With%20Overlapping%20Trades/README.md)
+43\. [Ten Signals, One Market Move: Training With Overlapping Trades](43.%20Ten%20Signals%2C%20One%20Market%20Move%20Training%20With%20Overlapping%20Trades/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/ten-signals-one-market-move-training)
 
-44\. [Fractional Differentiation: A Middle Ground Between Prices and Returns](44.%20Fractional%20Differentiation%20A%20Middle%20Ground%20Between%20Prices%20and%20Returns/README.md)
+44\. [Fractional Differentiation: A Middle Ground Between Prices and Returns](44.%20Fractional%20Differentiation%20A%20Middle%20Ground%20Between%20Prices%20and%20Returns/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/fractional-differentiation-a-middle)
 
-45\. [The Three Ways a Trade Can End: Targets, Stops, and Time Limits](45.%20The%20Three%20Ways%20a%20Trade%20Can%20End%20Targets%2C%20Stops%2C%20and%20Time%20Limits/README.md)
+45\. [The Three Ways a Trade Can End: Targets, Stops, and Time Limits](45.%20The%20Three%20Ways%20a%20Trade%20Can%20End%20Targets%2C%20Stops%2C%20and%20Time%20Limits/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/the-three-ways-a-trade-can-end-targets)
 
-46\. [How Leverage Turns Small Moves Into Big Losses](46.%20How%20Leverage%20Turns%20Small%20Moves%20Into%20Big%20Losses/README.md)
+46\. [How Leverage Turns Small Moves Into Big Losses](46.%20How%20Leverage%20Turns%20Small%20Moves%20Into%20Big%20Losses/README.md) | [Medium article](https://kaabar-sofien.medium.com/how-leverage-turns-small-moves-into-big-losses-cca0f6ceb4c4)
 
-47\. [How to Build a Trading Journal You Can Actually Learn From](47.%20How%20to%20Build%20a%20Trading%20Journal%20You%20Can%20Actually%20Learn%20From/README.md)
+47\. [How to Build a Trading Journal You Can Actually Learn From](47.%20How%20to%20Build%20a%20Trading%20Journal%20You%20Can%20Actually%20Learn%20From/README.md) | [Medium article](https://kaabar-sofien.medium.com/how-to-build-a-trading-journal-you-can-actually-learn-from-484a43db2cf6)
 
-48\. [How Many Losing Trades in a Row Is Normal?](48.%20How%20Many%20Losing%20Trades%20in%20a%20Row%20Is%20Normal/README.md)
+48\. [How Many Losing Trades in a Row Is Normal?](48.%20How%20Many%20Losing%20Trades%20in%20a%20Row%20Is%20Normal/README.md) | [Medium article](https://kaabar-sofien.medium.com/how-many-losing-trades-in-a-row-is-normal-862692130a4f)
+
+49\. [How Much of Your Portfolio's Diversification Is Just Noise?](49.%20How%20Much%20of%20Your%20Portfolio%27s%20Diversification%20Is%20Just%20Noise/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/how-much-of-your-portfolios-diversification)
+
+53\. [Anchored VWAP Explained: Where Should You Start Counting?](53.%20Anchored%20VWAP%20Explained%20Where%20Should%20You%20Start%20Counting/README.md) | [Medium article](https://kaabar-sofien.medium.com/anchored-vwap-explained-where-should-you-start-counting-ca9d51d1df82)
 
 ## My essays
 

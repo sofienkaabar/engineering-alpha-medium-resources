@@ -10,3 +10,5 @@ python experiment.py
 I count label overlap separately for each instrument inside mature training data. I compare the same classifier with uniform and uniqueness weights and score identical later events. I include 0.1% costs in entry/exit labels; overlapping event outcomes are not an investable account.
 
 I print calculations in the terminal. I keep fixed dates and assumptions in my script, and I export no article text, charts or data files.
+
+I published this article on [Engineering Alpha](https://abouttrading.substack.com/p/ten-signals-one-market-move-training).

@@ -10,3 +10,5 @@ python experiment.py
 I select a fixed fractional order using an early training diagnostic, retain 252 past observations and compare representations on matched later dates. I use a penalty-fixed linear model and include 0.1% entry and exit costs in its economic target. A stationarity-test result is not a forecast guarantee.
 
 I print calculations in the terminal. I keep fixed dates and assumptions in my script, and I export no article text, charts or data files.
+
+I published this article on [Engineering Alpha](https://abouttrading.substack.com/p/fractional-differentiation-a-middle).
