@@ -94,11 +94,17 @@ I keep my Engineering Alpha and Medium companion code here. I explain how I run 
 
 51\. [Beyond Correlation: Finding Market Relationships That Bend](51.%20Beyond%20Correlation%20Finding%20Market%20Relationships%20That%20Bend/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/beyond-correlation-finding-market)
 
+52\. [NCO From Scratch: Can Smaller Optimizers Build a More Stable Portfolio?](52.%20NCO%20From%20Scratch%20Can%20Smaller%20Optimizers%20Build%20a%20More%20Stable%20Portfolio/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/nco-from-scratch-can-smaller-optimizers)
+
 53\. [Anchored VWAP Explained: Where Should You Start Counting?](53.%20Anchored%20VWAP%20Explained%20Where%20Should%20You%20Start%20Counting/README.md) | [Medium article](https://kaabar-sofien.medium.com/anchored-vwap-explained-where-should-you-start-counting-ca9d51d1df82)
 
 54\. [The Bollinger Squeeze: Finding Compression Without Guessing the Breakout](54.%20The%20Bollinger%20Squeeze%20Finding%20Compression%20Without%20Guessing%20the%20Breakout/README.md) | [Medium article](https://kaabar-sofien.medium.com/the-bollinger-squeeze-finding-compression-without-guessing-the-breakout-dff3cda823dc)
 
 55\. [The Breakout Retest: Turning 'Old Resistance, New Support' Into a Rule](55.%20The%20Breakout%20Retest%20Turning%20%27Old%20Resistance%2C%20New%20Support%27%20Into%20a%20Rule/README.md) | [Medium article](https://kaabar-sofien.medium.com/the-breakout-retest-turning-old-resistance-new-support-into-a-rule-929c91bdbe90)
+
+56\. [Why One Great Trading Signal May Be the Wrong Goal](56.%20Why%20One%20Great%20Trading%20Signal%20May%20Be%20the%20Wrong%20Goal/README.md) | [Engineering Alpha article](https://abouttrading.substack.com/p/why-one-great-trading-signal-may)
+
+60\. [Is the Santa Rally Real, or Just a Good Story?](60.%20Is%20the%20Santa%20Rally%20Real%2C%20or%20Just%20a%20Good%20Story/README.md) | [Medium article](https://kaabar-sofien.medium.com/is-the-santa-rally-real-or-just-a-good-story-2490505d53e9)
 
 ## My essays
 
